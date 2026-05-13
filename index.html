@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iron &amp; Flow — Calistenia &amp; Boxe de Alta Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav class="nav" role="navigation" aria-label="Navegação principal">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo" aria-label="Iron &amp; Flow — início">
+        <span class="logo__iron">IRON</span><span class="logo__amp">&amp;</span><span class="logo__flow">FLOW</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="navMenu" role="list">
+        <li><a href="#modalities">Modalidades</a></li>
+        <li><a href="#plans">Planos</a></li>
+        <li><a href="#contact">Contato</a></li>
+        <li><a href="#contact" class="nav__cta">Começar Agora</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ░░ HERO ░░ -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=1600&q=80&auto=format&fit=crop"
+          alt=""
+          aria-hidden="true"
+          class="hero__img"
+          loading="eager"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__eyebrow fade-up">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            Calistenia · Boxe · Alta Performance
+          </div>
+
+          <h1 class="hero__title fade-up" id="heroTitle" style="--delay:.1s">
+            DISCIPLINA<br />
+            <em class="title--accent">FORJA</em><br />
+            CAMPEÕES.
+          </h1>
+
+          <p class="hero__sub fade-up" style="--delay:.2s">
+            Sem desculpas. Sem atalhos. O Iron &amp; Flow é um espaço construído para quem escolhe a transformação real — no corpo e na mente.
+          </p>
+
+          <div class="hero__actions fade-up" style="--delay:.3s">
+            <a href="#plans" class="btn btn--primary">Ver Planos e Preços</a>
+            <a href="#modalities" class="btn btn--ghost">Nossas Modalidades</a>
+          </div>
+
+          <div class="hero__stats fade-up" style="--delay:.4s" role="list" aria-label="Números do studio">
+            <div class="hero__stat" role="listitem">
+              <span class="stat__num" data-target="1200">0</span><span class="stat__suffix">+</span>
+              <span class="stat__label">Alunos Ativos</span>
+            </div>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <div class="hero__stat" role="listitem">
+              <span class="stat__num" data-target="8">0</span><span class="stat__suffix"> anos</span>
+              <span class="stat__label">No Mercado</span>
+            </div>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <div class="hero__stat" role="listitem">
+              <span class="stat__num" data-target="12">0</span><span class="stat__suffix"></span>
+              <span class="stat__label">Professores Especializados</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- floating tag -->
+        <div class="hero__tag fade-up" style="--delay:.5s" aria-hidden="true">
+          <span class="tag__num">01</span>
+          <span class="tag__text">URBAN<br/>STUDIO</span>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="scroll__line"></div>
+      </div>
+    </section>
+
+    <!-- ░░ MANIFESTO STRIP ░░ -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>FORÇA</span><span class="strip__dot">✦</span>
+        <span>DISCIPLINA</span><span class="strip__dot">✦</span>
+        <span>CALISTENIA</span><span class="strip__dot">✦</span>
+        <span>BOXE</span><span class="strip__dot">✦</span>
+        <span>SUPERAÇÃO</span><span class="strip__dot">✦</span>
+        <span>RESISTÊNCIA</span><span class="strip__dot">✦</span>
+        <span>IRON &amp; FLOW</span><span class="strip__dot">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span>FORÇA</span><span class="strip__dot">✦</span>
+        <span>DISCIPLINA</span><span class="strip__dot">✦</span>
+        <span>CALISTENIA</span><span class="strip__dot">✦</span>
+        <span>BOXE</span><span class="strip__dot">✦</span>
+        <span>SUPERAÇÃO</span><span class="strip__dot">✦</span>
+        <span>RESISTÊNCIA</span><span class="strip__dot">✦</span>
+        <span>IRON &amp; FLOW</span><span class="strip__dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ░░ MODALITIES ░░ -->
+    <section class="modalities" id="modalities" aria-labelledby="modalitiesTitle">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label">O que treinamos</span>
+          <h2 class="section-title" id="modalitiesTitle">CORPO. TÉCNICA.<br/>MENTALIDADE.</h2>
+        </div>
+
+        <div class="modalities__grid">
+
+          <article class="mod-card fade-up" style="--delay:0s">
+            <div class="mod-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=75&auto=format&fit=crop"
+                alt="Atleta realizando exercício de calistenia em barra"
+                loading="lazy"
+                class="mod-card__img"
+              />
+              <div class="mod-card__overlay" aria-hidden="true"></div>
+              <span class="mod-card__num" aria-hidden="true">01</span>
+            </div>
+            <div class="mod-card__body">
+              <h3 class="mod-card__title">Calistenia</h3>
+              <p class="mod-card__desc">Domine o peso do próprio corpo. Do básico ao avançado — muscle-up, handstand, front lever. Força funcional que vai onde você for.</p>
+              <a href="#contact" class="mod-card__link">Experimente →</a>
+            </div>
+          </article>
+
+          <article class="mod-card mod-card--featured fade-up" style="--delay:.12s">
+            <div class="mod-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1517438476312-10d79c077509?w=800&q=75&auto=format&fit=crop"
+                alt="Lutador de boxe treinando com saco de pancadas"
+                loading="lazy"
+                class="mod-card__img"
+              />
+              <div class="mod-card__overlay" aria-hidden="true"></div>
+              <span class="mod-card__num" aria-hidden="true">02</span>
+            </div>
+            <div class="mod-card__body">
+              <h3 class="mod-card__title">Boxe</h3>
+              <p class="mod-card__desc">Condicionamento físico intenso, defesa pessoal e disciplina marcial. Sparring técnico para todos os níveis sob orientação de ex-competidores.</p>
+              <a href="#contact" class="mod-card__link">Experimente →</a>
+            </div>
+          </article>
+
+          <article class="mod-card fade-up" style="--delay:.24s">
+            <div class="mod-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=75&auto=format&fit=crop"
+                alt="Atleta em treino funcional com kettlebell"
+                loading="lazy"
+                class="mod-card__img"
+              />
+              <div class="mod-card__overlay" aria-hidden="true"></div>
+              <span class="mod-card__num" aria-hidden="true">03</span>
+            </div>
+            <div class="mod-card__body">
+              <h3 class="mod-card__title">Treino Funcional</h3>
+              <p class="mod-card__desc">Alta intensidade, baixo impacto na rotina. Circuitos que desenvolvem força, mobilidade e resistência cardiovascular de forma integrada.</p>
+              <a href="#contact" class="mod-card__link">Experimente →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PLANS ░░ -->
+    <section class="plans" id="plans" aria-labelledby="plansTitle">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label">Invista em você</span>
+          <h2 class="section-title" id="plansTitle">ESCOLHA SEU<br/>PLANO.</h2>
+          <p class="section-sub">Sem taxa de matrícula no primeiro mês. Cancele quando quiser.</p>
+        </div>
+
+        <div class="plans__grid">
+
+          <!-- Mensal -->
+          <article class="plan-card fade-up" style="--delay:0s" aria-label="Plano Mensal">
+            <div class="plan-card__header">
+              <span class="plan-card__label">Mensal</span>
+              <div class="plan-card__price">
+                <span class="price__currency">R$</span>
+                <span class="price__amount">249</span>
+                <span class="price__period">/mês</span>
+              </div>
+              <p class="plan-card__tagline">Para quem está começando a jornada.</p>
+            </div>
+            <ul class="plan-card__features" aria-label="O que está incluso">
+              <li><span aria-hidden="true">✓</span> Acesso a todas as modalidades</li>
+              <li><span aria-hidden="true">✓</span> Aulas ilimitadas</li>
+              <li><span aria-hidden="true">✓</span> Avaliação física inicial</li>
+              <li><span aria-hidden="true">✓</span> App de treinos Iron &amp; Flow</li>
+              <li class="plan-card__feature--off"><span aria-hidden="true">✗</span> Personal coaching mensal</li>
+              <li class="plan-card__feature--off"><span aria-hidden="true">✗</span> Nutrição esportiva básica</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--full">Contratar Plano</a>
+          </article>
+
+          <!-- Trimestral — destaque -->
+          <article class="plan-card plan-card--featured fade-up" style="--delay:.12s" aria-label="Plano Trimestral — Mais Popular">
+            <div class="plan-card__badge">Mais Popular</div>
+            <div class="plan-card__header">
+              <span class="plan-card__label">Trimestral</span>
+              <div class="plan-card__price">
+                <span class="price__currency">R$</span>
+                <span class="price__amount">199</span>
+                <span class="price__period">/mês</span>
+              </div>
+              <p class="plan-card__tagline">Economia de 20% · Cobrado a cada 3 meses.</p>
+            </div>
+            <ul class="plan-card__features" aria-label="O que está incluso">
+              <li><span aria-hidden="true">✓</span> Acesso a todas as modalidades</li>
+              <li><span aria-hidden="true">✓</span> Aulas ilimitadas</li>
+              <li><span aria-hidden="true">✓</span> Avaliação física mensal</li>
+              <li><span aria-hidden="true">✓</span> App de treinos Iron &amp; Flow</li>
+              <li><span aria-hidden="true">✓</span> 1 sessão de personal coaching/mês</li>
+              <li class="plan-card__feature--off"><span aria-hidden="true">✗</span> Nutrição esportiva básica</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Contratar Plano</a>
+          </article>
+
+          <!-- Anual -->
+          <article class="plan-card fade-up" style="--delay:.24s" aria-label="Plano Anual">
+            <div class="plan-card__header">
+              <span class="plan-card__label">Anual</span>
+              <div class="plan-card__price">
+                <span class="price__currency">R$</span>
+                <span class="price__amount">159</span>
+                <span class="price__period">/mês</span>
+              </div>
+              <p class="plan-card__tagline">Melhor custo · Compromisso total com o resultado.</p>
+            </div>
+            <ul class="plan-card__features" aria-label="O que está incluso">
+              <li><span aria-hidden="true">✓</span> Acesso a todas as modalidades</li>
+              <li><span aria-hidden="true">✓</span> Aulas ilimitadas</li>
+              <li><span aria-hidden="true">✓</span> Avaliação física quinzenal</li>
+              <li><span aria-hidden="true">✓</span> App de treinos Iron &amp; Flow</li>
+              <li><span aria-hidden="true">✓</span> 2 sessões de personal coaching/mês</li>
+              <li><span aria-hidden="true">✓</span> Guia de nutrição esportiva incluso</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--full">Contratar Plano</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TESTIMONIAL ░░ -->
+    <section class="proof" aria-labelledby="proofTitle">
+      <div class="proof__bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1400&q=70&auto=format&fit=crop"
+          alt=""
+          loading="lazy"
+        />
+        <div class="proof__overlay"></div>
+      </div>
+      <div class="container proof__inner">
+        <span class="section-label fade-up" id="proofTitle">Resultados Reais</span>
+        <blockquote class="proof__quote fade-up" style="--delay:.1s">
+          <p>"Em 6 meses no Iron &amp; Flow perdi 18kg, aprendi a fazer muscle-up e nunca mais precisei de motivação externa. A estrutura do método cria disciplina por si só."</p>
+          <footer>
+            <div class="proof__avatar" aria-hidden="true">RM</div>
+            <div>
+              <cite class="proof__name">Rafael Mendes</cite>
+              <span class="proof__role">Aluno · Plano Anual · Turma Calistenia</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <div class="proof__stats fade-up" style="--delay:.2s" role="list">
+          <div role="listitem">
+            <strong>94%</strong>
+            <span>de retenção após 3 meses</span>
+          </div>
+          <div role="listitem">
+            <strong>4.9</strong>
+            <span>avaliação no Google (312 reviews)</span>
+          </div>
+          <div role="listitem">
+            <strong>#1</strong>
+            <span>Studio de Calistenia em SP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact__inner">
+
+        <div class="contact__info fade-up">
+          <span class="section-label">Fale Conosco</span>
+          <h2 class="section-title" id="contactTitle">PRONTO PARA<br/>COMEÇAR?</h2>
+          <p class="contact__desc">Agende uma aula experimental gratuita. Sem compromisso. Só traga disposição.</p>
+
+          <ul class="contact__perks">
+            <li><span class="perk__icon" aria-hidden="true">→</span> 1ª aula experimental grátis</li>
+            <li><span class="perk__icon" aria-hidden="true">→</span> Avaliação física inclusa</li>
+            <li><span class="perk__icon" aria-hidden="true">→</span> Resposta em até 2 horas</li>
+            <li><span class="perk__icon" aria-hidden="true">→</span> Sem taxas de matrícula</li>
+          </ul>
+
+          <div class="contact__direct">
+            <a href="tel:+5511999999999" class="contact__link">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 3.5A1.5 1.5 0 013.5 2h1.879a1.5 1.5 0 011.414 1l.707 1.768a1.5 1.5 0 01-.342 1.618L6.5 7.043A11.06 11.06 0 0010.957 11.5l.657-.658a1.5 1.5 0 011.618-.342l1.768.707A1.5 1.5 0 0116 12.621V14.5A1.5 1.5 0 0114.5 16C7.596 16 2 10.404 2 3.5z" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+              (11) 9 9999-9999
+            </a>
+            <a href="https://wa.me/5511999999999" class="contact__link" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 1.5a7.5 7.5 0 016.46 11.27L16.5 16.5l-3.8-1.02A7.5 7.5 0 119 1.5z" stroke="currentColor" stroke-width="1.3" fill="none"/><path d="M6.5 6.5c.2.5.7 1.4 1.2 1.9.5.5 1.4 1.1 2 1.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form fade-up" id="contactForm" novalidate aria-label="Formulário de contato" style="--delay:.1s">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name" class="form__label">Nome completo</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Rafael Mendes" autocomplete="name" required aria-required="true" />
+              <span class="form__error" aria-live="polite" id="nameError"></span>
+            </div>
+            <div class="form__group">
+              <label for="phone" class="form__label">WhatsApp</label>
+              <input type="tel" id="phone" name="phone" class="form__input" placeholder="(11) 9 9999-9999" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">E-mail</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="rafael@email.com" autocomplete="email" required aria-required="true" />
+            <span class="form__error" aria-live="polite" id="emailError"></span>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="modality" class="form__label">Modalidade de interesse</label>
+              <select id="modality" name="modality" class="form__select">
+                <option value="" disabled selected>Selecione...</option>
+                <option value="calistenia">Calistenia</option>
+                <option value="boxe">Boxe</option>
+                <option value="funcional">Treino Funcional</option>
+                <option value="all">Todas as modalidades</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="plan" class="form__label">Plano de interesse</label>
+              <select id="plan" name="plan" class="form__select">
+                <option value="" disabled selected>Selecione...</option>
+                <option value="monthly">Mensal — R$249</option>
+                <option value="quarterly">Trimestral — R$199/mês</option>
+                <option value="yearly">Anual — R$159/mês</option>
+                <option value="trial">Só quero a aula grátis</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="message" class="form__label">Conte-nos seu objetivo</label>
+            <textarea id="message" name="message" class="form__textarea" rows="3" placeholder="Emagrecimento, força, defesa pessoal, competição..." required aria-required="true"></textarea>
+            <span class="form__error" aria-live="polite" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn__text">Agendar Aula Experimental Grátis</span>
+            <span class="btn__loader" aria-hidden="true"></span>
+          </button>
+
+          <div class="form__success" id="formSuccess" role="alert" aria-live="assertive" hidden>
+            ✓ &nbsp; Recebemos seu contato! Te ligamos em até 2 horas.
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__iron">IRON</span><span class="logo__amp">&amp;</span><span class="logo__flow">FLOW</span>
+        <p class="footer__tagline">Treinamento de alta performance em calistenia e boxe. São Paulo — SP.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <a href="#modalities">Modalidades</a>
+        <a href="#plans">Planos</a>
+        <a href="#contact">Contato</a>
+        <a href="#">Instagram</a>
+        <a href="#">Política de Privacidade</a>
+      </nav>
+      <p class="footer__copy">© 2025 Iron &amp; Flow Studio Ltda. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
